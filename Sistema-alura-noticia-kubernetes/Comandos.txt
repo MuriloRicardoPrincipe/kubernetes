@@ -1,0 +1,9 @@
+kubectl get pods
+kubectl get svc
+kubectl apply -f .\svc-pod-2.yaml
+kubectl exec -it pod-1 -- bash
+curl 10.109.92.116:80
+exit 
+
+kubectl get nodes -o wide
+kubectl delete -f .\pod-2.yaml 
